@@ -996,8 +996,12 @@ void Router::rerouteAndCallbackConnectors(void)
         m_hyperedge_improver.execute(withMajorImprovements);
     }
 
-    // Perform centring and nudging for orthogonal routes.
-    improveOrthogonalRoutes(this);
+    // A zero nudging distance is used by interactive clients that need valid
+    // obstacle-avoiding routes without a whole-diagram aesthetic pass.
+    if (routingParameter(idealNudgingDistance) > 0)
+    {
+        improveOrthogonalRoutes(this);
+    }
 
     // Find a list of all the deleted connectors in hyperedges.
     HyperedgeNewAndDeletedObjectLists changedHyperedgeObjs = 

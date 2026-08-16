@@ -360,6 +360,19 @@ ConnDirFlags ShapeConnectionPin::directions(void) const
     return visDir;
 }
 
+
+void ShapeConnectionPin::setVisibilityEnabled(const bool enabled)
+{
+    const ConnDirFlags visibility = enabled ? directions() : ConnDirNone;
+    if (m_vertex->visDirections == visibility)
+    {
+        return;
+    }
+    m_vertex->visDirections = visibility;
+    m_router->setStaticGraphInvalidated(true);
+    m_router->registerSettingsChange();
+}
+
 void ShapeConnectionPin::outputCode(FILE *fp) const
 {
     COLA_ASSERT(m_shape || m_junction);

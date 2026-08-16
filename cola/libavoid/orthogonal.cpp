@@ -1729,22 +1729,33 @@ void fixConnectionPointVisibilityOnOutsideOfVisibilityGraph(Event **events,
 
 extern void generateStaticOrthogonalVisGraph(Router *router)
 {
-    const size_t n = router->m_obstacles.size();
+    size_t n = 0;
+    for (ObstacleList::const_iterator obstacleIt = router->m_obstacles.begin();
+            obstacleIt != router->m_obstacles.end(); ++obstacleIt)
+    {
+        if ((*obstacleIt)->routingEnabled())
+        {
+            ++n;
+        }
+    }
     const unsigned cpn = router->vertices.connsSize();
     // Set up the events for the vertical sweep.
     size_t totalEvents = (2 * n) + cpn;
     Event **events = new Event*[totalEvents];
     unsigned ctr = 0;
     ObstacleList::iterator obstacleIt = router->m_obstacles.begin();
-    for (unsigned i = 0; i < n; i++)
+    for (; obstacleIt != router->m_obstacles.end(); ++obstacleIt)
     {
         Obstacle *obstacle = *obstacleIt;
+        if (!obstacle->routingEnabled())
+        {
+            continue;
+        }
 #ifndef PAPER
         JunctionRef *junction = dynamic_cast<JunctionRef *> (obstacle);
         if (junction && ! junction->positionFixed())
         {
             // Junctions that are free to move are not treated as obstacles.
-            ++obstacleIt;
             totalEvents -= 2;
             continue;
         }
@@ -1755,8 +1766,6 @@ extern void generateStaticOrthogonalVisGraph(Router *router)
         Node *v = new Node(obstacle, midX);
         events[ctr++] = new Event(Open, v, bbox.min.y);
         events[ctr++] = new Event(Close, v, bbox.max.y);
-
-        ++obstacleIt;
     }
 
 #ifdef DEBUGHANDLER
@@ -1764,19 +1773,21 @@ extern void generateStaticOrthogonalVisGraph(Router *router)
     {
         std::vector<Box> obstacleBoxes;
         ObstacleList::iterator obstacleIt = router->m_obstacles.begin();
-        for (unsigned i = 0; i < n; i++)
+        for (; obstacleIt != router->m_obstacles.end(); ++obstacleIt)
         {
             Obstacle *obstacle = *obstacleIt;
+            if (!obstacle->routingEnabled())
+            {
+                continue;
+            }
             JunctionRef *junction = dynamic_cast<JunctionRef *> (obstacle);
             if (junction && ! junction->positionFixed())
             {
                 // Junctions that are free to move are not treated as obstacles.
-                ++obstacleIt;
                 continue;
             }
             Box bbox = obstacle->routingBox();
             obstacleBoxes.push_back(bbox);
-            ++obstacleIt;
         }
         router->debugHandler()->updateObstacleBoxes(obstacleBoxes);
     }
@@ -1864,15 +1875,18 @@ extern void generateStaticOrthogonalVisGraph(Router *router)
     SegmentListWrapper vertSegments;
     ctr = 0;
     obstacleIt = router->m_obstacles.begin();
-    for (unsigned i = 0; i < n; i++)
+    for (; obstacleIt != router->m_obstacles.end(); ++obstacleIt)
     {
         Obstacle *obstacle = *obstacleIt;
+        if (!obstacle->routingEnabled())
+        {
+            continue;
+        }
 #ifndef PAPER
         JunctionRef *junction = dynamic_cast<JunctionRef *> (obstacle);
         if (junction && ! junction->positionFixed())
         {
             // Junctions that are free to move are not treated as obstacles.
-            ++obstacleIt;
             continue;
         }
 #endif
@@ -1881,8 +1895,6 @@ extern void generateStaticOrthogonalVisGraph(Router *router)
         Node *v = new Node(obstacle, midY);
         events[ctr++] = new Event(Open, v, bbox.min.x);
         events[ctr++] = new Event(Close, v, bbox.max.x);
-
-        ++obstacleIt;
     }
     for (VertInf *curr = router->vertices.connsBegin();
             curr && (curr != router->vertices.shapesBegin());

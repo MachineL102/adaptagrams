@@ -98,6 +98,10 @@ class Obstacle
         Box routingBox(void) const;
         Polygon routingPolygon(void) const;
         ConnRefList attachedConnectors(void) const;
+#ifndef SWIG
+        void setRoutingEnabled(const bool enabled);
+        bool routingEnabled(void) const;
+#endif
 
     private:
         friend class Router;
@@ -134,6 +138,7 @@ class Obstacle
         unsigned int m_id;
         Polygon m_polygon;
         bool m_active;
+        bool m_routing_enabled;
         ObstacleList::iterator m_router_obstacles_pos;
         VertInf *m_first_vert;
         VertInf *m_last_vert;

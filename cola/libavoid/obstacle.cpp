@@ -35,6 +35,7 @@ Obstacle::Obstacle(Router *router, Polygon ply, const unsigned int id)
     : m_router(router),
       m_polygon(ply),
       m_active(false),
+      m_routing_enabled(true),
       m_first_vert(nullptr),
       m_last_vert(nullptr)
 {
@@ -94,6 +95,24 @@ Obstacle::~Obstacle()
     {
         delete *(m_connection_pins.begin());
     }
+}
+
+
+void Obstacle::setRoutingEnabled(const bool enabled)
+{
+    if (m_routing_enabled == enabled)
+    {
+        return;
+    }
+    m_routing_enabled = enabled;
+    m_router->setStaticGraphInvalidated(true);
+    m_router->registerSettingsChange();
+}
+
+
+bool Obstacle::routingEnabled(void) const
+{
+    return m_routing_enabled;
 }
 
 

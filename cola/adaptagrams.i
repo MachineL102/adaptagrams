@@ -6,6 +6,30 @@
 /* File : adaptagrams.i */
 %module(directors="1") adaptagrams
 
+#ifdef SWIGCSHARP
+/* Returned JSON strings must stay as pointers so managed callers can pass
+ * them to dialect_free_string instead of receiving an unowned C# string. */
+%typemap(imtype) dialect_owned_string "global::System.IntPtr";
+%typemap(cstype) dialect_owned_string "global::System.IntPtr";
+%typemap(csout) dialect_owned_string {
+  return $imcall;
+}
+#endif
+
+%inline %{
+typedef struct dialect_router dialect_router;
+typedef const char* dialect_owned_string;
+
+dialect_owned_string dialect_layout_global(const char* graph_json);
+dialect_owned_string dialect_layout_incremental(const char* request_json);
+dialect_router* dialect_router_create(const char* graph_json);
+dialect_owned_string dialect_route_edges(
+    dialect_router* router,
+    const char* moves_json);
+void dialect_router_destroy(dialect_router* router);
+void dialect_free_string(dialect_owned_string value);
+%}
+
 /* Allow target language to subclass and implement virtual methods for
  * these classes.
  */

@@ -33,8 +33,8 @@
 
 #else // Not NDEBUG
 
-  #ifdef _MSC_VER
-    // Compiling with Microsoft Visual C++ compiler
+  #if defined(_MSC_VER) && defined(USE_MFC)
+    // Compiling with Microsoft Visual C++ and explicitly using MFC.
 
     // Prevent inclusion of min and max macros.
     #define NOMINMAX

@@ -224,6 +224,16 @@ class AVOID_EXPORT ShapeConnectionPin
         //! @return The visibility directions for this connection pin.
         //!
         ConnDirFlags directions(void) const;
+
+        //! @brief Controls whether this pin participates in visibility-graph
+        //!        generation while preserving its configured directions.
+        //!
+        //! Interactive routers can disable pins that cannot be selected by
+        //! any connector being rerouted, reducing orthogonal graph rebuild
+        //! work without removing the pin or changing its connection class.
+#ifndef SWIG
+        void setVisibilityEnabled(const bool enabled);
+#endif
         
         //! @brief  Sets whether the pin is exclusive, i.e., only one connector
         //!         can attach to it.  This defaults to true for connection 
