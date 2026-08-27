@@ -20,6 +20,7 @@
 
 #ifndef VPSC_ASSERTIONS_H
 #define VPSC_ASSERTIONS_H
+#define USE_ASSERT_EXCEPTIONS
 
 #ifdef NDEBUG 
 

@@ -26,7 +26,7 @@
 #define AVOID_ASSERTIONS_H
 
 #define COLA_UNUSED(expr) do { (void)(expr); } while (0)
-
+#define USE_ASSERT_EXCEPTIONS
 #ifdef NDEBUG 
 
   #define COLA_ASSERT(expr)  static_cast<void>(0)
