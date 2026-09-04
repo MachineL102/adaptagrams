@@ -1,0 +1,544 @@
+Making all in libavoid
+make[1]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libavoid'
+Making all in .
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libavoid'
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-connectionpin.lo -MD -MP -MF .deps/libavoid_la-connectionpin.Tpo -c -o libavoid_la-connectionpin.lo `test -f 'connectionpin.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`connectionpin.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-connector.lo -MD -MP -MF .deps/libavoid_la-connector.Tpo -c -o libavoid_la-connector.lo `test -f 'connector.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`connector.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-connend.lo -MD -MP -MF .deps/libavoid_la-connend.Tpo -c -o libavoid_la-connend.lo `test -f 'connend.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`connend.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-geometry.lo -MD -MP -MF .deps/libavoid_la-geometry.Tpo -c -o libavoid_la-geometry.lo `test -f 'geometry.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`geometry.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-geomtypes.lo -MD -MP -MF .deps/libavoid_la-geomtypes.Tpo -c -o libavoid_la-geomtypes.lo `test -f 'geomtypes.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`geomtypes.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-graph.lo -MD -MP -MF .deps/libavoid_la-graph.Tpo -c -o libavoid_la-graph.lo `test -f 'graph.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`graph.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-junction.lo -MD -MP -MF .deps/libavoid_la-junction.Tpo -c -o libavoid_la-junction.lo `test -f 'junction.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`junction.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-makepath.lo -MD -MP -MF .deps/libavoid_la-makepath.Tpo -c -o libavoid_la-makepath.lo `test -f 'makepath.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`makepath.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-obstacle.lo -MD -MP -MF .deps/libavoid_la-obstacle.Tpo -c -o libavoid_la-obstacle.lo `test -f 'obstacle.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`obstacle.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-orthogonal.lo -MD -MP -MF .deps/libavoid_la-orthogonal.Tpo -c -o libavoid_la-orthogonal.lo `test -f 'orthogonal.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`orthogonal.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-router.lo -MD -MP -MF .deps/libavoid_la-router.Tpo -c -o libavoid_la-router.lo `test -f 'router.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`router.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-shape.lo -MD -MP -MF .deps/libavoid_la-shape.Tpo -c -o libavoid_la-shape.lo `test -f 'shape.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`shape.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-timer.lo -MD -MP -MF .deps/libavoid_la-timer.Tpo -c -o libavoid_la-timer.lo `test -f 'timer.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`timer.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-vertices.lo -MD -MP -MF .deps/libavoid_la-vertices.Tpo -c -o libavoid_la-vertices.lo `test -f 'vertices.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`vertices.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-viscluster.lo -MD -MP -MF .deps/libavoid_la-viscluster.Tpo -c -o libavoid_la-viscluster.lo `test -f 'viscluster.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`viscluster.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-visibility.lo -MD -MP -MF .deps/libavoid_la-visibility.Tpo -c -o libavoid_la-visibility.lo `test -f 'visibility.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`visibility.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-obstacle.lo -MD -MP -MF .deps/libavoid_la-obstacle.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/obstacle.cpp -o libavoid_la-obstacle.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-geomtypes.lo -MD -MP -MF .deps/libavoid_la-geomtypes.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/geomtypes.cpp -o libavoid_la-geomtypes.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-vertices.lo -MD -MP -MF .deps/libavoid_la-vertices.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/vertices.cpp -o libavoid_la-vertices.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-geometry.lo -MD -MP -MF .deps/libavoid_la-geometry.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/geometry.cpp -o libavoid_la-geometry.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-connend.lo -MD -MP -MF .deps/libavoid_la-connend.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/connend.cpp -o libavoid_la-connend.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-connector.lo -MD -MP -MF .deps/libavoid_la-connector.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/connector.cpp -o libavoid_la-connector.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-shape.lo -MD -MP -MF .deps/libavoid_la-shape.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/shape.cpp -o libavoid_la-shape.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-connectionpin.lo -MD -MP -MF .deps/libavoid_la-connectionpin.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/connectionpin.cpp -o libavoid_la-connectionpin.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-viscluster.lo -MD -MP -MF .deps/libavoid_la-viscluster.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/viscluster.cpp -o libavoid_la-viscluster.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-timer.lo -MD -MP -MF .deps/libavoid_la-timer.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/timer.cpp -o libavoid_la-timer.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-makepath.lo -MD -MP -MF .deps/libavoid_la-makepath.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/makepath.cpp -o libavoid_la-makepath.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-orthogonal.lo -MD -MP -MF .deps/libavoid_la-orthogonal.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/orthogonal.cpp -o libavoid_la-orthogonal.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-visibility.lo -MD -MP -MF .deps/libavoid_la-visibility.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/visibility.cpp -o libavoid_la-visibility.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-graph.lo -MD -MP -MF .deps/libavoid_la-graph.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/graph.cpp -o libavoid_la-graph.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-router.lo -MD -MP -MF .deps/libavoid_la-router.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/router.cpp -o libavoid_la-router.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-junction.lo -MD -MP -MF .deps/libavoid_la-junction.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/junction.cpp -o libavoid_la-junction.o
+mv -f .deps/libavoid_la-timer.Tpo .deps/libavoid_la-timer.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-vpsc.lo -MD -MP -MF .deps/libavoid_la-vpsc.Tpo -c -o libavoid_la-vpsc.lo `test -f 'vpsc.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`vpsc.cpp
+In file included from /tmp/mindnote-adaptagrams-src/libavoid/assertions.h:47,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/geometry.h:40,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/vertices.cpp:30:
+/tmp/mindnote-adaptagrams-src/libavoid/vertices.cpp: In destructor ‘Avoid::VertInf::~VertInf()’:
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: warning: ‘throw’ will always call ‘terminate’ [-Wterminate]
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/vertices.cpp:186:5: note: in expansion of macro ‘COLA_ASSERT’
+  186 |     COLA_ASSERT(orphaned());
+      |     ^~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: note: in C++11 destructors default to ‘noexcept’
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/vertices.cpp:186:5: note: in expansion of macro ‘COLA_ASSERT’
+  186 |     COLA_ASSERT(orphaned());
+      |     ^~~~~~~~~~~
+In file included from /tmp/mindnote-adaptagrams-src/libavoid/assertions.h:47,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/geometry.h:40,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/obstacle.h:38,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/obstacle.cpp:26:
+/tmp/mindnote-adaptagrams-src/libavoid/obstacle.cpp: In destructor ‘virtual Avoid::Obstacle::~Obstacle()’:
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: warning: ‘throw’ will always call ‘terminate’ [-Wterminate]
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/obstacle.cpp:79:5: note: in expansion of macro ‘COLA_ASSERT’
+   79 |     COLA_ASSERT(m_active == false);
+      |     ^~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: note: in C++11 destructors default to ‘noexcept’
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/obstacle.cpp:79:5: note: in expansion of macro ‘COLA_ASSERT’
+   79 |     COLA_ASSERT(m_active == false);
+      |     ^~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: warning: ‘throw’ will always call ‘terminate’ [-Wterminate]
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/obstacle.cpp:80:5: note: in expansion of macro ‘COLA_ASSERT’
+   80 |     COLA_ASSERT(m_first_vert != nullptr);
+      |     ^~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: note: in C++11 destructors default to ‘noexcept’
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/obstacle.cpp:80:5: note: in expansion of macro ‘COLA_ASSERT’
+   80 |     COLA_ASSERT(m_first_vert != nullptr);
+      |     ^~~~~~~~~~~
+In file included from /tmp/mindnote-adaptagrams-src/libavoid/assertions.h:47,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/geometry.h:40,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/connend.h:39,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/connectionpin.h:38,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/connectionpin.cpp:27:
+/tmp/mindnote-adaptagrams-src/libavoid/connectionpin.cpp: In destructor ‘Avoid::ShapeConnectionPin::~ShapeConnectionPin()’:
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: warning: ‘throw’ will always call ‘terminate’ [-Wterminate]
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/connectionpin.cpp:173:5: note: in expansion of macro ‘COLA_ASSERT’
+  173 |     COLA_ASSERT(m_shape || m_junction);
+      |     ^~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: note: in C++11 destructors default to ‘noexcept’
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/connectionpin.cpp:173:5: note: in expansion of macro ‘COLA_ASSERT’
+  173 |     COLA_ASSERT(m_shape || m_junction);
+      |     ^~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/connectionpin.cpp: In member function ‘void Avoid::ShapeConnectionPin::setVisibilityEnabled(bool)’:
+/tmp/mindnote-adaptagrams-src/libavoid/connectionpin.cpp:366:45: warning: enumerated and non-enumerated type in conditional expression [-Wextra]
+  366 |     const ConnDirFlags visibility = enabled ? directions() : ConnDirNone;
+      |                                     ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-vpsc.lo -MD -MP -MF .deps/libavoid_la-vpsc.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/vpsc.cpp -o libavoid_la-vpsc.o
+In file included from /tmp/mindnote-adaptagrams-src/libavoid/assertions.h:47,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/geometry.h:40,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/shape.h:38,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/router.cpp:31:
+/tmp/mindnote-adaptagrams-src/libavoid/router.cpp: In destructor ‘virtual Avoid::Router::~Router()’:
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: warning: ‘throw’ will always call ‘terminate’ [-Wterminate]
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/router.cpp:142:5: note: in expansion of macro ‘COLA_ASSERT’
+  142 |     COLA_ASSERT(m_obstacles.size() == 0);
+      |     ^~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: note: in C++11 destructors default to ‘noexcept’
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/router.cpp:142:5: note: in expansion of macro ‘COLA_ASSERT’
+  142 |     COLA_ASSERT(m_obstacles.size() == 0);
+      |     ^~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: warning: ‘throw’ will always call ‘terminate’ [-Wterminate]
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/router.cpp:143:5: note: in expansion of macro ‘COLA_ASSERT’
+  143 |     COLA_ASSERT(connRefs.size() == 0);
+      |     ^~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: note: in C++11 destructors default to ‘noexcept’
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/router.cpp:143:5: note: in expansion of macro ‘COLA_ASSERT’
+  143 |     COLA_ASSERT(connRefs.size() == 0);
+      |     ^~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: warning: ‘throw’ will always call ‘terminate’ [-Wterminate]
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/router.cpp:144:5: note: in expansion of macro ‘COLA_ASSERT’
+  144 |     COLA_ASSERT(visGraph.size() == 0);
+      |     ^~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: note: in C++11 destructors default to ‘noexcept’
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/router.cpp:144:5: note: in expansion of macro ‘COLA_ASSERT’
+  144 |     COLA_ASSERT(visGraph.size() == 0);
+      |     ^~~~~~~~~~~
+In file included from /tmp/mindnote-adaptagrams-src/libavoid/assertions.h:47,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/geometry.h:40,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/connector.h:38,
+                 from /tmp/mindnote-adaptagrams-src/libavoid/connector.cpp:34:
+/tmp/mindnote-adaptagrams-src/libavoid/connector.cpp: In destructor ‘Avoid::ConnRef::~ConnRef()’:
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: warning: ‘throw’ will always call ‘terminate’ [-Wterminate]
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/connector.cpp:109:5: note: in expansion of macro ‘COLA_ASSERT’
+  109 |     COLA_ASSERT(m_router);
+      |     ^~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libvpsc/assertions.h:53:15: note: in C++11 destructors default to ‘noexcept’
+   53 |               throw vpsc::CriticalFailure(__STRING(expr), __FILE__, __LINE__, \
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   54 |                       __ASSERT_FUNCTION); \
+      |                       ~~~~~~~~~~~~~~~~~~
+/tmp/mindnote-adaptagrams-src/libavoid/connector.cpp:109:5: note: in expansion of macro ‘COLA_ASSERT’
+  109 |     COLA_ASSERT(m_router);
+      |     ^~~~~~~~~~~
+mv -f .deps/libavoid_la-geometry.Tpo .deps/libavoid_la-geometry.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-hyperedge.lo -MD -MP -MF .deps/libavoid_la-hyperedge.Tpo -c -o libavoid_la-hyperedge.lo `test -f 'hyperedge.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`hyperedge.cpp
+mv -f .deps/libavoid_la-connectionpin.Tpo .deps/libavoid_la-connectionpin.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-hyperedgeimprover.lo -MD -MP -MF .deps/libavoid_la-hyperedgeimprover.Tpo -c -o libavoid_la-hyperedgeimprover.lo `test -f 'hyperedgeimprover.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`hyperedgeimprover.cpp
+mv -f .deps/libavoid_la-viscluster.Tpo .deps/libavoid_la-viscluster.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-mtst.lo -MD -MP -MF .deps/libavoid_la-mtst.Tpo -c -o libavoid_la-mtst.lo `test -f 'mtst.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`mtst.cpp
+mv -f .deps/libavoid_la-junction.Tpo .deps/libavoid_la-junction.Plo
+mv -f .deps/libavoid_la-shape.Tpo .deps/libavoid_la-shape.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-hyperedgetree.lo -MD -MP -MF .deps/libavoid_la-hyperedgetree.Tpo -c -o libavoid_la-hyperedgetree.lo `test -f 'hyperedgetree.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`hyperedgetree.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-scanline.lo -MD -MP -MF .deps/libavoid_la-scanline.Tpo -c -o libavoid_la-scanline.lo `test -f 'scanline.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`scanline.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-hyperedge.lo -MD -MP -MF .deps/libavoid_la-hyperedge.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/hyperedge.cpp -o libavoid_la-hyperedge.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-hyperedgeimprover.lo -MD -MP -MF .deps/libavoid_la-hyperedgeimprover.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/hyperedgeimprover.cpp -o libavoid_la-hyperedgeimprover.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-mtst.lo -MD -MP -MF .deps/libavoid_la-mtst.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/mtst.cpp -o libavoid_la-mtst.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-hyperedgetree.lo -MD -MP -MF .deps/libavoid_la-hyperedgetree.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/hyperedgetree.cpp -o libavoid_la-hyperedgetree.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-scanline.lo -MD -MP -MF .deps/libavoid_la-scanline.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/scanline.cpp -o libavoid_la-scanline.o
+mv -f .deps/libavoid_la-vertices.Tpo .deps/libavoid_la-vertices.Plo
+mv -f .deps/libavoid_la-connend.Tpo .deps/libavoid_la-connend.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libavoid_la-actioninfo.lo -MD -MP -MF .deps/libavoid_la-actioninfo.Tpo -c -o libavoid_la-actioninfo.lo `test -f 'actioninfo.cpp' || echo '/tmp/mindnote-adaptagrams-src/libavoid/'`actioninfo.cpp
+mv -f .deps/libavoid_la-graph.Tpo .deps/libavoid_la-graph.Plo
+mv -f .deps/libavoid_la-obstacle.Tpo .deps/libavoid_la-obstacle.Plo
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libavoid -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libavoid -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libavoid_la-actioninfo.lo -MD -MP -MF .deps/libavoid_la-actioninfo.Tpo -c /tmp/mindnote-adaptagrams-src/libavoid/actioninfo.cpp -o libavoid_la-actioninfo.o
+mv -f .deps/libavoid_la-visibility.Tpo .deps/libavoid_la-visibility.Plo
+mv -f .deps/libavoid_la-geomtypes.Tpo .deps/libavoid_la-geomtypes.Plo
+mv -f .deps/libavoid_la-makepath.Tpo .deps/libavoid_la-makepath.Plo
+mv -f .deps/libavoid_la-actioninfo.Tpo .deps/libavoid_la-actioninfo.Plo
+mv -f .deps/libavoid_la-scanline.Tpo .deps/libavoid_la-scanline.Plo
+mv -f .deps/libavoid_la-hyperedgetree.Tpo .deps/libavoid_la-hyperedgetree.Plo
+mv -f .deps/libavoid_la-hyperedge.Tpo .deps/libavoid_la-hyperedge.Plo
+mv -f .deps/libavoid_la-connector.Tpo .deps/libavoid_la-connector.Plo
+mv -f .deps/libavoid_la-mtst.Tpo .deps/libavoid_la-mtst.Plo
+mv -f .deps/libavoid_la-hyperedgeimprover.Tpo .deps/libavoid_la-hyperedgeimprover.Plo
+mv -f .deps/libavoid_la-vpsc.Tpo .deps/libavoid_la-vpsc.Plo
+mv -f .deps/libavoid_la-orthogonal.Tpo .deps/libavoid_la-orthogonal.Plo
+mv -f .deps/libavoid_la-router.Tpo .deps/libavoid_la-router.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=link g++  -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -no-undefined  -o libavoid.la -rpath /usr/local/lib libavoid_la-connectionpin.lo libavoid_la-connector.lo libavoid_la-connend.lo libavoid_la-geometry.lo libavoid_la-geomtypes.lo libavoid_la-graph.lo libavoid_la-junction.lo libavoid_la-makepath.lo libavoid_la-obstacle.lo libavoid_la-orthogonal.lo libavoid_la-router.lo libavoid_la-shape.lo libavoid_la-timer.lo libavoid_la-vertices.lo libavoid_la-viscluster.lo libavoid_la-visibility.lo libavoid_la-vpsc.lo libavoid_la-hyperedge.lo libavoid_la-hyperedgeimprover.lo libavoid_la-mtst.lo libavoid_la-hyperedgetree.lo libavoid_la-scanline.lo libavoid_la-actioninfo.lo  
+libtool: link: ar cr .libs/libavoid.a  libavoid_la-connectionpin.o libavoid_la-connector.o libavoid_la-connend.o libavoid_la-geometry.o libavoid_la-geomtypes.o libavoid_la-graph.o libavoid_la-junction.o libavoid_la-makepath.o libavoid_la-obstacle.o libavoid_la-orthogonal.o libavoid_la-router.o libavoid_la-shape.o libavoid_la-timer.o libavoid_la-vertices.o libavoid_la-viscluster.o libavoid_la-visibility.o libavoid_la-vpsc.o libavoid_la-hyperedge.o libavoid_la-hyperedgeimprover.o libavoid_la-mtst.o libavoid_la-hyperedgetree.o libavoid_la-scanline.o libavoid_la-actioninfo.o
+libtool: link: ranlib .libs/libavoid.a
+libtool: link: ( cd ".libs" && rm -f "libavoid.la" && ln -s "../libavoid.la" "libavoid.la" )
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libavoid'
+Making all in tests
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libavoid/tests'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libavoid/tests'
+make[1]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libavoid'
+Making all in libvpsc
+make[1]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libvpsc'
+Making all in .
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libvpsc'
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libvpsc_la-block.lo -MD -MP -MF .deps/libvpsc_la-block.Tpo -c -o libvpsc_la-block.lo `test -f 'block.cpp' || echo '/tmp/mindnote-adaptagrams-src/libvpsc/'`block.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libvpsc_la-blocks.lo -MD -MP -MF .deps/libvpsc_la-blocks.Tpo -c -o libvpsc_la-blocks.lo `test -f 'blocks.cpp' || echo '/tmp/mindnote-adaptagrams-src/libvpsc/'`blocks.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libvpsc_la-constraint.lo -MD -MP -MF .deps/libvpsc_la-constraint.Tpo -c -o libvpsc_la-constraint.lo `test -f 'constraint.cpp' || echo '/tmp/mindnote-adaptagrams-src/libvpsc/'`constraint.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libvpsc_la-rectangle.lo -MD -MP -MF .deps/libvpsc_la-rectangle.Tpo -c -o libvpsc_la-rectangle.lo `test -f 'rectangle.cpp' || echo '/tmp/mindnote-adaptagrams-src/libvpsc/'`rectangle.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libvpsc_la-solve_VPSC.lo -MD -MP -MF .deps/libvpsc_la-solve_VPSC.Tpo -c -o libvpsc_la-solve_VPSC.lo `test -f 'solve_VPSC.cpp' || echo '/tmp/mindnote-adaptagrams-src/libvpsc/'`solve_VPSC.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libvpsc_la-variable.lo -MD -MP -MF .deps/libvpsc_la-variable.Tpo -c -o libvpsc_la-variable.lo `test -f 'variable.cpp' || echo '/tmp/mindnote-adaptagrams-src/libvpsc/'`variable.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libvpsc_la-cbuffer.lo -MD -MP -MF .deps/libvpsc_la-cbuffer.Tpo -c -o libvpsc_la-cbuffer.lo `test -f 'cbuffer.cpp' || echo '/tmp/mindnote-adaptagrams-src/libvpsc/'`cbuffer.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libvpsc_la-constraint.lo -MD -MP -MF .deps/libvpsc_la-constraint.Tpo -c /tmp/mindnote-adaptagrams-src/libvpsc/constraint.cpp -o libvpsc_la-constraint.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libvpsc_la-blocks.lo -MD -MP -MF .deps/libvpsc_la-blocks.Tpo -c /tmp/mindnote-adaptagrams-src/libvpsc/blocks.cpp -o libvpsc_la-blocks.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libvpsc_la-rectangle.lo -MD -MP -MF .deps/libvpsc_la-rectangle.Tpo -c /tmp/mindnote-adaptagrams-src/libvpsc/rectangle.cpp -o libvpsc_la-rectangle.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libvpsc_la-variable.lo -MD -MP -MF .deps/libvpsc_la-variable.Tpo -c /tmp/mindnote-adaptagrams-src/libvpsc/variable.cpp -o libvpsc_la-variable.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libvpsc_la-solve_VPSC.lo -MD -MP -MF .deps/libvpsc_la-solve_VPSC.Tpo -c /tmp/mindnote-adaptagrams-src/libvpsc/solve_VPSC.cpp -o libvpsc_la-solve_VPSC.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libvpsc_la-block.lo -MD -MP -MF .deps/libvpsc_la-block.Tpo -c /tmp/mindnote-adaptagrams-src/libvpsc/block.cpp -o libvpsc_la-block.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libvpsc -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libvpsc -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libvpsc_la-cbuffer.lo -MD -MP -MF .deps/libvpsc_la-cbuffer.Tpo -c /tmp/mindnote-adaptagrams-src/libvpsc/cbuffer.cpp -o libvpsc_la-cbuffer.o
+mv -f .deps/libvpsc_la-variable.Tpo .deps/libvpsc_la-variable.Plo
+mv -f .deps/libvpsc_la-cbuffer.Tpo .deps/libvpsc_la-cbuffer.Plo
+mv -f .deps/libvpsc_la-blocks.Tpo .deps/libvpsc_la-blocks.Plo
+mv -f .deps/libvpsc_la-block.Tpo .deps/libvpsc_la-block.Plo
+mv -f .deps/libvpsc_la-constraint.Tpo .deps/libvpsc_la-constraint.Plo
+mv -f .deps/libvpsc_la-rectangle.Tpo .deps/libvpsc_la-rectangle.Plo
+mv -f .deps/libvpsc_la-solve_VPSC.Tpo .deps/libvpsc_la-solve_VPSC.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=link g++  -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -no-undefined  -o libvpsc.la -rpath /usr/local/lib libvpsc_la-block.lo libvpsc_la-blocks.lo libvpsc_la-constraint.lo libvpsc_la-rectangle.lo libvpsc_la-solve_VPSC.lo libvpsc_la-variable.lo libvpsc_la-cbuffer.lo  
+libtool: link: ar cr .libs/libvpsc.a  libvpsc_la-block.o libvpsc_la-blocks.o libvpsc_la-constraint.o libvpsc_la-rectangle.o libvpsc_la-solve_VPSC.o libvpsc_la-variable.o libvpsc_la-cbuffer.o
+libtool: link: ranlib .libs/libvpsc.a
+libtool: link: ( cd ".libs" && rm -f "libvpsc.la" && ln -s "../libvpsc.la" "libvpsc.la" )
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libvpsc'
+Making all in tests
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libvpsc/tests'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libvpsc/tests'
+make[1]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libvpsc'
+Making all in libcola
+make[1]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola'
+make  all-recursive
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola'
+Making all in .
+make[3]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola'
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-cola.lo -MD -MP -MF .deps/libcola_la-cola.Tpo -c -o libcola_la-cola.lo `test -f 'cola.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`cola.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-colafd.lo -MD -MP -MF .deps/libcola_la-colafd.Tpo -c -o libcola_la-colafd.lo `test -f 'colafd.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`colafd.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-conjugate_gradient.lo -MD -MP -MF .deps/libcola_la-conjugate_gradient.Tpo -c -o libcola_la-conjugate_gradient.lo `test -f 'conjugate_gradient.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`conjugate_gradient.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-gradient_projection.lo -MD -MP -MF .deps/libcola_la-gradient_projection.Tpo -c -o libcola_la-gradient_projection.lo `test -f 'gradient_projection.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`gradient_projection.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-straightener.lo -MD -MP -MF .deps/libcola_la-straightener.Tpo -c -o libcola_la-straightener.lo `test -f 'straightener.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`straightener.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-connected_components.lo -MD -MP -MF .deps/libcola_la-connected_components.Tpo -c -o libcola_la-connected_components.lo `test -f 'connected_components.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`connected_components.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-convex_hull.lo -MD -MP -MF .deps/libcola_la-convex_hull.Tpo -c -o libcola_la-convex_hull.lo `test -f 'convex_hull.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`convex_hull.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-cluster.lo -MD -MP -MF .deps/libcola_la-cluster.Tpo -c -o libcola_la-cluster.lo `test -f 'cluster.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`cluster.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-compound_constraints.lo -MD -MP -MF .deps/libcola_la-compound_constraints.Tpo -c -o libcola_la-compound_constraints.lo `test -f 'compound_constraints.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`compound_constraints.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-pseudorandom.lo -MD -MP -MF .deps/libcola_la-pseudorandom.Tpo -c -o libcola_la-pseudorandom.lo `test -f 'pseudorandom.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`pseudorandom.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-output_svg.lo -MD -MP -MF .deps/libcola_la-output_svg.Tpo -c -o libcola_la-output_svg.lo `test -f 'output_svg.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`output_svg.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-cc_clustercontainmentconstraints.lo -MD -MP -MF .deps/libcola_la-cc_clustercontainmentconstraints.Tpo -c -o libcola_la-cc_clustercontainmentconstraints.lo `test -f 'cc_clustercontainmentconstraints.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`cc_clustercontainmentconstraints.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-cc_nonoverlapconstraints.lo -MD -MP -MF .deps/libcola_la-cc_nonoverlapconstraints.Tpo -c -o libcola_la-cc_nonoverlapconstraints.lo `test -f 'cc_nonoverlapconstraints.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`cc_nonoverlapconstraints.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-box.lo -MD -MP -MF .deps/libcola_la-box.Tpo -c -o libcola_la-box.lo `test -f 'box.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`box.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-shapepair.lo -MD -MP -MF .deps/libcola_la-shapepair.Tpo -c -o libcola_la-shapepair.lo `test -f 'shapepair.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`shapepair.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-straightener.lo -MD -MP -MF .deps/libcola_la-straightener.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/straightener.cpp -o libcola_la-straightener.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-colafd.lo -MD -MP -MF .deps/libcola_la-colafd.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/colafd.cpp -o libcola_la-colafd.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-pseudorandom.lo -MD -MP -MF .deps/libcola_la-pseudorandom.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/pseudorandom.cpp -o libcola_la-pseudorandom.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-convex_hull.lo -MD -MP -MF .deps/libcola_la-convex_hull.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/convex_hull.cpp -o libcola_la-convex_hull.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-connected_components.lo -MD -MP -MF .deps/libcola_la-connected_components.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/connected_components.cpp -o libcola_la-connected_components.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-cola.lo -MD -MP -MF .deps/libcola_la-cola.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/cola.cpp -o libcola_la-cola.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-cluster.lo -MD -MP -MF .deps/libcola_la-cluster.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/cluster.cpp -o libcola_la-cluster.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-conjugate_gradient.lo -MD -MP -MF .deps/libcola_la-conjugate_gradient.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/conjugate_gradient.cpp -o libcola_la-conjugate_gradient.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-cc_nonoverlapconstraints.lo -MD -MP -MF .deps/libcola_la-cc_nonoverlapconstraints.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/cc_nonoverlapconstraints.cpp -o libcola_la-cc_nonoverlapconstraints.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-cc_clustercontainmentconstraints.lo -MD -MP -MF .deps/libcola_la-cc_clustercontainmentconstraints.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/cc_clustercontainmentconstraints.cpp -o libcola_la-cc_clustercontainmentconstraints.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-gradient_projection.lo -MD -MP -MF .deps/libcola_la-gradient_projection.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/gradient_projection.cpp -o libcola_la-gradient_projection.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-output_svg.lo -MD -MP -MF .deps/libcola_la-output_svg.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/output_svg.cpp -o libcola_la-output_svg.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-compound_constraints.lo -MD -MP -MF .deps/libcola_la-compound_constraints.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/compound_constraints.cpp -o libcola_la-compound_constraints.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-box.lo -MD -MP -MF .deps/libcola_la-box.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/box.cpp -o libcola_la-box.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-shapepair.lo -MD -MP -MF .deps/libcola_la-shapepair.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/shapepair.cpp -o libcola_la-shapepair.o
+mv -f .deps/libcola_la-pseudorandom.Tpo .deps/libcola_la-pseudorandom.Plo
+In file included from /tmp/mindnote-adaptagrams-src/libcola/output_svg.cpp:26:
+/tmp/mindnote-adaptagrams-src/libcola/output_svg.h:24:10: fatal error: libcola/config.h: No such file or directory
+   24 | #include "libcola/config.h"
+      |          ^~~~~~~~~~~~~~~~~~
+compilation terminated.
+make[3]: *** [Makefile:689: libcola_la-output_svg.lo] Error 1
+make[3]: *** Waiting for unfinished jobs....
+mv -f .deps/libcola_la-shapepair.Tpo .deps/libcola_la-shapepair.Plo
+mv -f .deps/libcola_la-box.Tpo .deps/libcola_la-box.Plo
+mv -f .deps/libcola_la-conjugate_gradient.Tpo .deps/libcola_la-conjugate_gradient.Plo
+mv -f .deps/libcola_la-convex_hull.Tpo .deps/libcola_la-convex_hull.Plo
+mv -f .deps/libcola_la-cc_clustercontainmentconstraints.Tpo .deps/libcola_la-cc_clustercontainmentconstraints.Plo
+mv -f .deps/libcola_la-connected_components.Tpo .deps/libcola_la-connected_components.Plo
+mv -f .deps/libcola_la-gradient_projection.Tpo .deps/libcola_la-gradient_projection.Plo
+mv -f .deps/libcola_la-cc_nonoverlapconstraints.Tpo .deps/libcola_la-cc_nonoverlapconstraints.Plo
+mv -f .deps/libcola_la-cluster.Tpo .deps/libcola_la-cluster.Plo
+mv -f .deps/libcola_la-cola.Tpo .deps/libcola_la-cola.Plo
+mv -f .deps/libcola_la-compound_constraints.Tpo .deps/libcola_la-compound_constraints.Plo
+mv -f .deps/libcola_la-straightener.Tpo .deps/libcola_la-straightener.Plo
+mv -f .deps/libcola_la-colafd.Tpo .deps/libcola_la-colafd.Plo
+make[3]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola'
+make[2]: *** [Makefile:778: all-recursive] Error 1
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola'
+make[1]: *** [Makefile:480: all] Error 2
+make[1]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola'
+make: *** [Makefile:391: all-recursive] Error 1
+Making all in libavoid
+make[1]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libavoid'
+Making all in .
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libavoid'
+make[2]: Nothing to be done for 'all-am'.
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libavoid'
+Making all in tests
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libavoid/tests'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libavoid/tests'
+make[1]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libavoid'
+Making all in libvpsc
+make[1]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libvpsc'
+Making all in .
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libvpsc'
+make[2]: Nothing to be done for 'all-am'.
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libvpsc'
+Making all in tests
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libvpsc/tests'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libvpsc/tests'
+make[1]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libvpsc'
+Making all in libcola
+make[1]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola'
+make  all-recursive
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola'
+Making all in .
+make[3]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola'
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola  -I/tmp/mindnote-adaptagrams-src  -I/usr/local/include/libcola -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libcola_la-output_svg.lo -MD -MP -MF .deps/libcola_la-output_svg.Tpo -c -o libcola_la-output_svg.lo `test -f 'output_svg.cpp' || echo '/tmp/mindnote-adaptagrams-src/libcola/'`output_svg.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libcola -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libcola_la-output_svg.lo -MD -MP -MF .deps/libcola_la-output_svg.Tpo -c /tmp/mindnote-adaptagrams-src/libcola/output_svg.cpp -o libcola_la-output_svg.o
+mv -f .deps/libcola_la-output_svg.Tpo .deps/libcola_la-output_svg.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=link g++  -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2   -o libcola.la -rpath /usr/local/lib libcola_la-cola.lo libcola_la-colafd.lo libcola_la-conjugate_gradient.lo libcola_la-gradient_projection.lo libcola_la-straightener.lo libcola_la-connected_components.lo libcola_la-convex_hull.lo libcola_la-cluster.lo libcola_la-compound_constraints.lo libcola_la-pseudorandom.lo libcola_la-output_svg.lo libcola_la-cc_clustercontainmentconstraints.lo libcola_la-cc_nonoverlapconstraints.lo libcola_la-box.lo libcola_la-shapepair.lo ../libvpsc/libvpsc.la  
+libtool: link: ar cr .libs/libcola.a  libcola_la-cola.o libcola_la-colafd.o libcola_la-conjugate_gradient.o libcola_la-gradient_projection.o libcola_la-straightener.o libcola_la-connected_components.o libcola_la-convex_hull.o libcola_la-cluster.o libcola_la-compound_constraints.o libcola_la-pseudorandom.o libcola_la-output_svg.o libcola_la-cc_clustercontainmentconstraints.o libcola_la-cc_nonoverlapconstraints.o libcola_la-box.o libcola_la-shapepair.o
+libtool: link: ranlib .libs/libcola.a
+libtool: link: ( cd ".libs" && rm -f "libcola.la" && ln -s "../libcola.la" "libcola.la" )
+make[3]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola'
+Making all in tests
+make[3]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola/tests'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola/tests'
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola'
+make[1]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libcola'
+Making all in libtopology
+make[1]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libtopology'
+Making all in .
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libtopology'
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libtopology_la-topology_graph.lo -MD -MP -MF .deps/libtopology_la-topology_graph.Tpo -c -o libtopology_la-topology_graph.lo `test -f 'topology_graph.cpp' || echo '/tmp/mindnote-adaptagrams-src/libtopology/'`topology_graph.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libtopology_la-topology_constraints.lo -MD -MP -MF .deps/libtopology_la-topology_constraints.Tpo -c -o libtopology_la-topology_constraints.lo `test -f 'topology_constraints.cpp' || echo '/tmp/mindnote-adaptagrams-src/libtopology/'`topology_constraints.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libtopology_la-compute_forces.lo -MD -MP -MF .deps/libtopology_la-compute_forces.Tpo -c -o libtopology_la-compute_forces.lo `test -f 'compute_forces.cpp' || echo '/tmp/mindnote-adaptagrams-src/libtopology/'`compute_forces.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libtopology_la-topology_constraints_constructor.lo -MD -MP -MF .deps/libtopology_la-topology_constraints_constructor.Tpo -c -o libtopology_la-topology_constraints_constructor.lo `test -f 'topology_constraints_constructor.cpp' || echo '/tmp/mindnote-adaptagrams-src/libtopology/'`topology_constraints_constructor.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libtopology_la-resize.lo -MD -MP -MF .deps/libtopology_la-resize.Tpo -c -o libtopology_la-resize.lo `test -f 'resize.cpp' || echo '/tmp/mindnote-adaptagrams-src/libtopology/'`resize.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libtopology_la-cola_topology_addon.lo -MD -MP -MF .deps/libtopology_la-cola_topology_addon.Tpo -c -o libtopology_la-cola_topology_addon.lo `test -f 'cola_topology_addon.cpp' || echo '/tmp/mindnote-adaptagrams-src/libtopology/'`cola_topology_addon.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libtopology_la-orthogonal_topology.lo -MD -MP -MF .deps/libtopology_la-orthogonal_topology.Tpo -c -o libtopology_la-orthogonal_topology.lo `test -f 'orthogonal_topology.cpp' || echo '/tmp/mindnote-adaptagrams-src/libtopology/'`orthogonal_topology.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libtopology_la-topology_constraints.lo -MD -MP -MF .deps/libtopology_la-topology_constraints.Tpo -c /tmp/mindnote-adaptagrams-src/libtopology/topology_constraints.cpp -o libtopology_la-topology_constraints.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libtopology_la-topology_graph.lo -MD -MP -MF .deps/libtopology_la-topology_graph.Tpo -c /tmp/mindnote-adaptagrams-src/libtopology/topology_graph.cpp -o libtopology_la-topology_graph.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libtopology_la-compute_forces.lo -MD -MP -MF .deps/libtopology_la-compute_forces.Tpo -c /tmp/mindnote-adaptagrams-src/libtopology/compute_forces.cpp -o libtopology_la-compute_forces.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libtopology_la-topology_constraints_constructor.lo -MD -MP -MF .deps/libtopology_la-topology_constraints_constructor.Tpo -c /tmp/mindnote-adaptagrams-src/libtopology/topology_constraints_constructor.cpp -o libtopology_la-topology_constraints_constructor.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libtopology_la-cola_topology_addon.lo -MD -MP -MF .deps/libtopology_la-cola_topology_addon.Tpo -c /tmp/mindnote-adaptagrams-src/libtopology/cola_topology_addon.cpp -o libtopology_la-cola_topology_addon.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libtopology_la-resize.lo -MD -MP -MF .deps/libtopology_la-resize.Tpo -c /tmp/mindnote-adaptagrams-src/libtopology/resize.cpp -o libtopology_la-resize.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libtopology -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libtopology -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libtopology_la-orthogonal_topology.lo -MD -MP -MF .deps/libtopology_la-orthogonal_topology.Tpo -c /tmp/mindnote-adaptagrams-src/libtopology/orthogonal_topology.cpp -o libtopology_la-orthogonal_topology.o
+mv -f .deps/libtopology_la-compute_forces.Tpo .deps/libtopology_la-compute_forces.Plo
+mv -f .deps/libtopology_la-resize.Tpo .deps/libtopology_la-resize.Plo
+mv -f .deps/libtopology_la-topology_graph.Tpo .deps/libtopology_la-topology_graph.Plo
+mv -f .deps/libtopology_la-topology_constraints.Tpo .deps/libtopology_la-topology_constraints.Plo
+mv -f .deps/libtopology_la-cola_topology_addon.Tpo .deps/libtopology_la-cola_topology_addon.Plo
+mv -f .deps/libtopology_la-topology_constraints_constructor.Tpo .deps/libtopology_la-topology_constraints_constructor.Plo
+mv -f .deps/libtopology_la-orthogonal_topology.Tpo .deps/libtopology_la-orthogonal_topology.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=link g++  -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2   -o libtopology.la -rpath /usr/local/lib libtopology_la-topology_graph.lo libtopology_la-topology_constraints.lo libtopology_la-compute_forces.lo libtopology_la-topology_constraints_constructor.lo libtopology_la-resize.lo libtopology_la-cola_topology_addon.lo libtopology_la-orthogonal_topology.lo ../libavoid/libavoid.la ../libcola/libcola.la ../libvpsc/libvpsc.la 
+libtool: link: ar cr .libs/libtopology.a  libtopology_la-topology_graph.o libtopology_la-topology_constraints.o libtopology_la-compute_forces.o libtopology_la-topology_constraints_constructor.o libtopology_la-resize.o libtopology_la-cola_topology_addon.o libtopology_la-orthogonal_topology.o
+libtool: link: ranlib .libs/libtopology.a
+libtool: link: ( cd ".libs" && rm -f "libtopology.la" && ln -s "../libtopology.la" "libtopology.la" )
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libtopology'
+Making all in tests
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libtopology/tests'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libtopology/tests'
+make[1]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libtopology'
+Making all in libdialect
+make[1]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libdialect'
+Making all in .
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libdialect'
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-aca.lo -MD -MP -MF .deps/libdialect_la-aca.Tpo -c -o libdialect_la-aca.lo `test -f 'aca.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`aca.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-bendseqlookup.lo -MD -MP -MF .deps/libdialect_la-bendseqlookup.Tpo -c -o libdialect_la-bendseqlookup.lo `test -f 'bendseqlookup.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`bendseqlookup.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-chains.lo -MD -MP -MF .deps/libdialect_la-chains.Tpo -c -o libdialect_la-chains.lo `test -f 'chains.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`chains.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-constraints.lo -MD -MP -MF .deps/libdialect_la-constraints.Tpo -c -o libdialect_la-constraints.lo `test -f 'constraints.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`constraints.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-edges.lo -MD -MP -MF .deps/libdialect_la-edges.Tpo -c -o libdialect_la-edges.lo `test -f 'edges.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`edges.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-expansion.lo -MD -MP -MF .deps/libdialect_la-expansion.Tpo -c -o libdialect_la-expansion.lo `test -f 'expansion.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`expansion.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-faces.lo -MD -MP -MF .deps/libdialect_la-faces.Tpo -c -o libdialect_la-faces.lo `test -f 'faces.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`faces.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-graphs.lo -MD -MP -MF .deps/libdialect_la-graphs.Tpo -c -o libdialect_la-graphs.lo `test -f 'graphs.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`graphs.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-hola.lo -MD -MP -MF .deps/libdialect_la-hola.Tpo -c -o libdialect_la-hola.lo `test -f 'hola.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`hola.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-io.lo -MD -MP -MF .deps/libdialect_la-io.Tpo -c -o libdialect_la-io.lo `test -f 'io.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`io.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-logging.lo -MD -MP -MF .deps/libdialect_la-logging.Tpo -c -o libdialect_la-logging.lo `test -f 'logging.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`logging.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-nearalign.lo -MD -MP -MF .deps/libdialect_la-nearalign.Tpo -c -o libdialect_la-nearalign.lo `test -f 'nearalign.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`nearalign.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-nexes.lo -MD -MP -MF .deps/libdialect_la-nexes.Tpo -c -o libdialect_la-nexes.lo `test -f 'nexes.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`nexes.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-nodeconfig.lo -MD -MP -MF .deps/libdialect_la-nodeconfig.Tpo -c -o libdialect_la-nodeconfig.lo `test -f 'nodeconfig.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`nodeconfig.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-nodes.lo -MD -MP -MF .deps/libdialect_la-nodes.Tpo -c -o libdialect_la-nodes.lo `test -f 'nodes.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`nodes.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-ortho.lo -MD -MP -MF .deps/libdialect_la-ortho.Tpo -c -o libdialect_la-ortho.lo `test -f 'ortho.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`ortho.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-chains.lo -MD -MP -MF .deps/libdialect_la-chains.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/chains.cpp -o libdialect_la-chains.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-bendseqlookup.lo -MD -MP -MF .deps/libdialect_la-bendseqlookup.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/bendseqlookup.cpp -o libdialect_la-bendseqlookup.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-edges.lo -MD -MP -MF .deps/libdialect_la-edges.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/edges.cpp -o libdialect_la-edges.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-aca.lo -MD -MP -MF .deps/libdialect_la-aca.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/aca.cpp -o libdialect_la-aca.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-expansion.lo -MD -MP -MF .deps/libdialect_la-expansion.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/expansion.cpp -o libdialect_la-expansion.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-faces.lo -MD -MP -MF .deps/libdialect_la-faces.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/faces.cpp -o libdialect_la-faces.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-constraints.lo -MD -MP -MF .deps/libdialect_la-constraints.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/constraints.cpp -o libdialect_la-constraints.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-logging.lo -MD -MP -MF .deps/libdialect_la-logging.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/logging.cpp -o libdialect_la-logging.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-graphs.lo -MD -MP -MF .deps/libdialect_la-graphs.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/graphs.cpp -o libdialect_la-graphs.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-hola.lo -MD -MP -MF .deps/libdialect_la-hola.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/hola.cpp -o libdialect_la-hola.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-nodeconfig.lo -MD -MP -MF .deps/libdialect_la-nodeconfig.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/nodeconfig.cpp -o libdialect_la-nodeconfig.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-nodes.lo -MD -MP -MF .deps/libdialect_la-nodes.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/nodes.cpp -o libdialect_la-nodes.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-io.lo -MD -MP -MF .deps/libdialect_la-io.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/io.cpp -o libdialect_la-io.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-nearalign.lo -MD -MP -MF .deps/libdialect_la-nearalign.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/nearalign.cpp -o libdialect_la-nearalign.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-ortho.lo -MD -MP -MF .deps/libdialect_la-ortho.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/ortho.cpp -o libdialect_la-ortho.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-nexes.lo -MD -MP -MF .deps/libdialect_la-nexes.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/nexes.cpp -o libdialect_la-nexes.o
+mv -f .deps/libdialect_la-logging.Tpo .deps/libdialect_la-logging.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-peeling.lo -MD -MP -MF .deps/libdialect_la-peeling.Tpo -c -o libdialect_la-peeling.lo `test -f 'peeling.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`peeling.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-peeling.lo -MD -MP -MF .deps/libdialect_la-peeling.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/peeling.cpp -o libdialect_la-peeling.o
+mv -f .deps/libdialect_la-nexes.Tpo .deps/libdialect_la-nexes.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-planarise.lo -MD -MP -MF .deps/libdialect_la-planarise.Tpo -c -o libdialect_la-planarise.lo `test -f 'planarise.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`planarise.cpp
+mv -f .deps/libdialect_la-ortho.Tpo .deps/libdialect_la-ortho.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-qalookup.lo -MD -MP -MF .deps/libdialect_la-qalookup.Tpo -c -o libdialect_la-qalookup.lo `test -f 'qalookup.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`qalookup.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-planarise.lo -MD -MP -MF .deps/libdialect_la-planarise.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/planarise.cpp -o libdialect_la-planarise.o
+mv -f .deps/libdialect_la-edges.Tpo .deps/libdialect_la-edges.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-quadaction.lo -MD -MP -MF .deps/libdialect_la-quadaction.Tpo -c -o libdialect_la-quadaction.lo `test -f 'quadaction.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`quadaction.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-qalookup.lo -MD -MP -MF .deps/libdialect_la-qalookup.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/qalookup.cpp -o libdialect_la-qalookup.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-quadaction.lo -MD -MP -MF .deps/libdialect_la-quadaction.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/quadaction.cpp -o libdialect_la-quadaction.o
+mv -f .deps/libdialect_la-io.Tpo .deps/libdialect_la-io.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-routing.lo -MD -MP -MF .deps/libdialect_la-routing.Tpo -c -o libdialect_la-routing.lo `test -f 'routing.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`routing.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-routing.lo -MD -MP -MF .deps/libdialect_la-routing.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/routing.cpp -o libdialect_la-routing.o
+mv -f .deps/libdialect_la-nodes.Tpo .deps/libdialect_la-nodes.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-sides.lo -MD -MP -MF .deps/libdialect_la-sides.Tpo -c -o libdialect_la-sides.lo `test -f 'sides.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`sides.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-sides.lo -MD -MP -MF .deps/libdialect_la-sides.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/sides.cpp -o libdialect_la-sides.o
+mv -f .deps/libdialect_la-nodeconfig.Tpo .deps/libdialect_la-nodeconfig.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-treeplacement.lo -MD -MP -MF .deps/libdialect_la-treeplacement.Tpo -c -o libdialect_la-treeplacement.lo `test -f 'treeplacement.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`treeplacement.cpp
+mv -f .deps/libdialect_la-bendseqlookup.Tpo .deps/libdialect_la-bendseqlookup.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola  -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC   -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -MT libdialect_la-trees.lo -MD -MP -MF .deps/libdialect_la-trees.Tpo -c -o libdialect_la-trees.lo `test -f 'trees.cpp' || echo '/tmp/mindnote-adaptagrams-src/libdialect/'`trees.cpp
+mv -f .deps/libdialect_la-expansion.Tpo .deps/libdialect_la-expansion.Plo
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-treeplacement.lo -MD -MP -MF .deps/libdialect_la-treeplacement.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/treeplacement.cpp -o libdialect_la-treeplacement.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I/tmp/mindnote-adaptagrams-src/libdialect -I../libcola -I/tmp/mindnote-adaptagrams-src -I/usr/local/include/libdialect -fPIC -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch -std=gnu++11 -g -O2 -MT libdialect_la-trees.lo -MD -MP -MF .deps/libdialect_la-trees.Tpo -c /tmp/mindnote-adaptagrams-src/libdialect/trees.cpp -o libdialect_la-trees.o
+mv -f .deps/libdialect_la-nearalign.Tpo .deps/libdialect_la-nearalign.Plo
+mv -f .deps/libdialect_la-hola.Tpo .deps/libdialect_la-hola.Plo
+mv -f .deps/libdialect_la-quadaction.Tpo .deps/libdialect_la-quadaction.Plo
+mv -f .deps/libdialect_la-constraints.Tpo .deps/libdialect_la-constraints.Plo
+mv -f .deps/libdialect_la-chains.Tpo .deps/libdialect_la-chains.Plo
+mv -f .deps/libdialect_la-aca.Tpo .deps/libdialect_la-aca.Plo
+mv -f .deps/libdialect_la-peeling.Tpo .deps/libdialect_la-peeling.Plo
+/tmp/mindnote-adaptagrams-src/libdialect/trees.cpp: In member function ‘void dialect::Tree::addNetworkToRoutingAdapter(dialect::RoutingAdapter&, dialect::TreeRoutingType, dialect::Graph_SP)’:
+/tmp/mindnote-adaptagrams-src/libdialect/trees.cpp:666:71: warning: enumerated and non-enumerated type in conditional expression [-Wextra]
+  666 |                         lowerDirs = trt >= TreeRoutingType::MONOTONIC ? ordinalRootDirs : Compass::libavoidConnDirs.at(up);
+      |                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mv -f .deps/libdialect_la-qalookup.Tpo .deps/libdialect_la-qalookup.Plo
+mv -f .deps/libdialect_la-faces.Tpo .deps/libdialect_la-faces.Plo
+mv -f .deps/libdialect_la-routing.Tpo .deps/libdialect_la-routing.Plo
+/tmp/mindnote-adaptagrams-src/libdialect/trees.cpp: In member function ‘dialect::Node_SP dialect::Tree::buildRootlessBox(dialect::CardinalDir) const’:
+/tmp/mindnote-adaptagrams-src/libdialect/trees.cpp:598:11: warning: this statement may fall through [-Wimplicit-fallthrough=]
+  598 |         x += rootW;
+      |         ~~^~~~~~~~
+/tmp/mindnote-adaptagrams-src/libdialect/trees.cpp:600:5: note: here
+  600 |     case CardinalDir::WEST:
+      |     ^~~~
+/tmp/mindnote-adaptagrams-src/libdialect/trees.cpp:607:11: warning: this statement may fall through [-Wimplicit-fallthrough=]
+  607 |         y += rootH;
+      |         ~~^~~~~~~~
+/tmp/mindnote-adaptagrams-src/libdialect/trees.cpp:609:5: note: here
+  609 |     case CardinalDir::NORTH:
+      |     ^~~~
+mv -f .deps/libdialect_la-sides.Tpo .deps/libdialect_la-sides.Plo
+mv -f .deps/libdialect_la-graphs.Tpo .deps/libdialect_la-graphs.Plo
+mv -f .deps/libdialect_la-planarise.Tpo .deps/libdialect_la-planarise.Plo
+In file included from /usr/include/c++/11/deque:60,
+                 from /tmp/mindnote-adaptagrams-src/libdialect/trees.cpp:25:
+In static member function ‘static _Tp* std::__copy_move<_IsMove, true, std::random_access_iterator_tag>::__copy_m(const _Tp*, const _Tp*, _Tp*) [with _Tp = double; bool _IsMove = false]’,
+    inlined from ‘_OI std::__copy_move_a2(_II, _II, _OI) [with bool _IsMove = false; _II = double*; _OI = double*]’ at /usr/include/c++/11/bits/stl_algobase.h:495:30,
+    inlined from ‘_OI std::__copy_move_a1(_II, _II, _OI) [with bool _IsMove = false; _II = double*; _OI = double*]’ at /usr/include/c++/11/bits/stl_algobase.h:522:42,
+    inlined from ‘_OI std::__copy_move_a(_II, _II, _OI) [with bool _IsMove = false; _II = double*; _OI = double*]’ at /usr/include/c++/11/bits/stl_algobase.h:529:31,
+    inlined from ‘_OI std::copy(_II, _II, _OI) [with _II = double*; _OI = double*]’ at /usr/include/c++/11/bits/stl_algobase.h:620:7,
+    inlined from ‘static _ForwardIterator std::__uninitialized_copy<true>::__uninit_copy(_InputIterator, _InputIterator, _ForwardIterator) [with _InputIterator = double*; _ForwardIterator = double*]’ at /usr/include/c++/11/bits/stl_uninitialized.h:110:27,
+    inlined from ‘_ForwardIterator std::uninitialized_copy(_InputIterator, _InputIterator, _ForwardIterator) [with _InputIterator = double*; _ForwardIterator = double*]’ at /usr/include/c++/11/bits/stl_uninitialized.h:151:15,
+    inlined from ‘_ForwardIterator std::__uninitialized_copy_a(_InputIterator, _InputIterator, _ForwardIterator, std::allocator<_Tp>&) [with _InputIterator = double*; _ForwardIterator = double*; _Tp = double]’ at /usr/include/c++/11/bits/stl_uninitialized.h:333:37,
+    inlined from ‘std::vector<_Tp, _Alloc>& std::vector<_Tp, _Alloc>::operator=(const std::vector<_Tp, _Alloc>&) [with _Tp = double; _Alloc = std::allocator<double>]’ at /usr/include/c++/11/bits/vector.tcc:245:35,
+    inlined from ‘std::vector<double> dialect::Tree::getBounds(unsigned int, double) const’ at /tmp/mindnote-adaptagrams-src/libdialect/trees.cpp:416:37:
+/usr/include/c++/11/bits/stl_algobase.h:431:30: warning: ‘void* __builtin_memmove(void*, const void*, long unsigned int)’ writing 1 or more bytes into a region of size 0 overflows the destination [-Wstringop-overflow=]
+  431 |             __builtin_memmove(__result, __first, sizeof(_Tp) * _Num);
+      |             ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/x86_64-linux-gnu/c++/11/bits/c++allocator.h:33,
+                 from /usr/include/c++/11/bits/allocator.h:46,
+                 from /usr/include/c++/11/deque:64,
+                 from /tmp/mindnote-adaptagrams-src/libdialect/trees.cpp:25:
+/usr/include/c++/11/ext/new_allocator.h: In member function ‘std::vector<double> dialect::Tree::getBounds(unsigned int, double) const’:
+/usr/include/c++/11/ext/new_allocator.h:127:48: note: at offset 16 into destination object of size 16 allocated by ‘operator new’
+  127 |         return static_cast<_Tp*>(::operator new(__n * sizeof(_Tp)));
+      |                                  ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+mv -f .deps/libdialect_la-treeplacement.Tpo .deps/libdialect_la-treeplacement.Plo
+mv -f .deps/libdialect_la-trees.Tpo .deps/libdialect_la-trees.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=link g++  -Wall -W -Wpointer-arith -Wcast-align -Wsign-compare -Woverloaded-virtual -Wswitch  -std=gnu++11 -g -O2 -no-undefined  -o libdialect.la -rpath /usr/local/lib libdialect_la-aca.lo libdialect_la-bendseqlookup.lo libdialect_la-chains.lo libdialect_la-constraints.lo libdialect_la-edges.lo libdialect_la-expansion.lo libdialect_la-faces.lo libdialect_la-graphs.lo libdialect_la-hola.lo libdialect_la-io.lo libdialect_la-logging.lo libdialect_la-nearalign.lo libdialect_la-nexes.lo libdialect_la-nodeconfig.lo libdialect_la-nodes.lo libdialect_la-ortho.lo libdialect_la-peeling.lo libdialect_la-planarise.lo libdialect_la-qalookup.lo libdialect_la-quadaction.lo libdialect_la-routing.lo libdialect_la-sides.lo libdialect_la-treeplacement.lo libdialect_la-trees.lo ../libavoid/libavoid.la ../libcola/libcola.la ../libvpsc/libvpsc.la 
+libtool: link: ar cr .libs/libdialect.a  libdialect_la-aca.o libdialect_la-bendseqlookup.o libdialect_la-chains.o libdialect_la-constraints.o libdialect_la-edges.o libdialect_la-expansion.o libdialect_la-faces.o libdialect_la-graphs.o libdialect_la-hola.o libdialect_la-io.o libdialect_la-logging.o libdialect_la-nearalign.o libdialect_la-nexes.o libdialect_la-nodeconfig.o libdialect_la-nodes.o libdialect_la-ortho.o libdialect_la-peeling.o libdialect_la-planarise.o libdialect_la-qalookup.o libdialect_la-quadaction.o libdialect_la-routing.o libdialect_la-sides.o libdialect_la-treeplacement.o libdialect_la-trees.o
+libtool: link: ranlib .libs/libdialect.a
+libtool: link: ( cd ".libs" && rm -f "libdialect.la" && ln -s "../libdialect.la" "libdialect.la" )
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libdialect'
+Making all in tests
+make[2]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libdialect/tests'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libdialect/tests'
+make[1]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests/libdialect'
+make[1]: Entering directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests'
+make[1]: Nothing to be done for 'all-am'.
+make[1]: Leaving directory '/mnt/g/MindNote/native/third_party/adaptagrams/cola/build-wsl-libdialect-tests'

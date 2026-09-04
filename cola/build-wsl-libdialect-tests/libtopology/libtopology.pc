@@ -1,0 +1,12 @@
+prefix=/usr/local
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: libtopology
+Description: A library containing extensions to libcola to support topology preserving constraint-based layout.
+URL: http://www.adaptagrams.org/
+Version: 0.1
+Requires:
+Libs: -L${libdir} -ltopology
+Cflags: -I${includedir}/libtopology

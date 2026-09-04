@@ -1,0 +1,12 @@
+prefix=/usr/local
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: libdialect
+Description: DiAlEcT = Distribute + Arrange + Emend + Transform
+URL: http://www.adaptagrams.org/
+Version: 0.1
+Libs: -L${libdir} -ldialect
+Cflags: -I${includedir}/libdialect
+

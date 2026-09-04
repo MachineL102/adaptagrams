@@ -51,6 +51,7 @@ int main(void) {
     cout << "ACA" << endl;
     for (auto p : names) {
         string dir = p.first, file = p.second;
+        cout << "graphs/"+dir+"/"+file+".tglf" << endl;
         Graph_SP graph = buildGraphFromTglfFile("graphs/"+dir+"/"+file+".tglf");
         cout << dir << "/" << file << "..." << std::flush;
         graph->getIEL();
